@@ -1,0 +1,39 @@
+[
+  {
+    "file": "purchasing-policy.md",
+    "title": "Purchasing and Approval Policy",
+    "department": "Company",
+    "classification": "Internal",
+    "version": "2.1",
+    "effective_date": "2026-07-01",
+    "source_type": "policy"
+  },
+  {
+    "file": "travel-policy.md",
+    "title": "Business Travel and Expenses Policy",
+    "department": "Company",
+    "classification": "Internal",
+    "version": "3.0",
+    "effective_date": "2026-06-15",
+    "source_type": "policy"
+  },
+  {
+    "file": "people-rewards-policy.md",
+    "title": "Rewards and Bonus Policy",
+    "department": "People",
+    "classification": "Confidential",
+    "version": "1.4",
+    "effective_date": "2026-01-01",
+    "source_type": "policy"
+  },
+  {
+    "file": "security-incident-standard.md",
+    "title": "Security Incident Standard",
+    "department": "Security",
+    "classification": "Restricted",
+    "version": "4.2",
+    "effective_date": "2026-08-20",
+    "source_type": "standard"
+  }
+]
+

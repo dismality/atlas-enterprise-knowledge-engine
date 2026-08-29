@@ -1,0 +1,14 @@
+services:
+  atlas:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - atlas-data:/app/.atlas
+
+volumes:
+  atlas-data:
+

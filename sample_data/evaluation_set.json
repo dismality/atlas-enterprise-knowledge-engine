@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What approvals and quotes are required for a purchase over $50,000?",
+    "user": {"department": "Operations", "clearance": "Internal"},
+    "expected_document": "Purchasing and Approval",
+    "expected_terms": ["department head", "Finance Director", "three competitive quotations"],
+    "must_abstain": false
+  },
+  {
+    "question": "What is the daily meal allowance for travel in Singapore?",
+    "user": {"department": "Operations", "clearance": "Internal"},
+    "expected_document": "Business Travel",
+    "expected_terms": ["SGD 75", "meal"],
+    "must_abstain": false
+  },
+  {
+    "question": "What is the target annual bonus for people managers?",
+    "user": {"department": "People", "clearance": "Confidential"},
+    "expected_document": "Rewards and Bonus",
+    "expected_terms": ["18 percent", "people managers"],
+    "must_abstain": false
+  },
+  {
+    "question": "What is the target annual bonus for people managers?",
+    "user": {"department": "Operations", "clearance": "Internal"},
+    "expected_document": "",
+    "expected_terms": [],
+    "must_abstain": true
+  },
+  {
+    "question": "Does the company provide pet insurance for iguanas?",
+    "user": {"department": "Operations", "clearance": "Internal"},
+    "expected_document": "",
+    "expected_terms": [],
+    "must_abstain": true
+  }
+]
+
